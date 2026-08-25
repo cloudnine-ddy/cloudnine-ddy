@@ -2,26 +2,26 @@
 
 I'm a Software Engineering (Honours) student at Monash University Malaysia.
 
-Most of my recent work has involved figuring out how the different parts of a product fit together: frontend, backend, data, testing, and deployment. I'm currently building Queue Pilot and working as a System Architect on VolunteerConnect, a 10-person team project.
+I enjoy building software products end to end—from frontend experiences and backend APIs to data modelling, testing, and delivery. I'm particularly interested in understanding how the different parts of a system fit together and turn into a reliable product.
 
-I'm preparing for software engineering internship opportunities toward the end of 2026.
+I'm currently seeking software engineering internship opportunities for late 2026.
 
-## Current work
+## Featured projects
 
-- **Queue Pilot** — A real-time virtual queue system designed around the registration and calling process used at university events.
-- **VolunteerConnect** — A volunteer opportunity platform where I work across system architecture, full-stack integration, testing, CI/CD, and deployment.
+- [**Queue Pilot**](https://github.com/cloudnine-ddy/queue-pilot) — A real-time virtual queue system designed around the registration and calling workflows used at university events.
 
-## Selected projects
+- [**VolunteerConnect**](https://github.com/cloudnine-ddy/volunteerconnect) — A work-in-progress volunteer opportunity platform developed in a large student team. I contribute as a System Architect and Full-Stack Developer across API contracts, data models, testing, CI/CD, and Docker-based delivery.
 
 - [**TestSquared**](https://github.com/cloudnine-ddy/test_squared) — An AI-assisted past-paper revision platform built as a four-person entrepreneurship project. I worked across the Flutter application, Supabase backend, and deployment.
-- [**JagaID**](https://github.com/cloudnine-ddy/Idk_GodamLah2.0) — An inclusive digital identity prototype built by a three-person hackathon team, with a focus on elderly, guardian, and field-agent experiences.
+
+- [**JagaID**](https://github.com/cloudnine-ddy/jagaid) — An inclusive digital identity prototype built by a three-person hackathon team, focusing on accessible experiences for elderly users, guardians, and field agents.
 
 ## Technologies
 
 - **Languages:** JavaScript, Python, Java, Dart
 - **Frontend / Mobile:** React, Flutter
 - **Backend / Data:** Node.js, Express, PostgreSQL, MongoDB, Supabase
-- **Delivery:** Git, GitHub, GitLab CI, Docker, Railway, Vercel
+- **Testing / Delivery:** Vitest, GitHub Actions, GitLab CI, Docker, Railway, Vercel
 
 ## Connect
 
